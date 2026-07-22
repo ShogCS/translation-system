@@ -1,0 +1,1 @@
+<?php namespace App\Models; use Illuminate\Database\Eloquent\Model; class UserRoleLookup extends Model { protected $table = 'user_role_lookups'; protected $primaryKey = 'role_id'; public $timestamps = false; protected $fillable = ['role_name']; }
